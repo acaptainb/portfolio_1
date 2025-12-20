@@ -65,7 +65,8 @@ export default {
 }
 
 .nav-link.router-link-exact-active {
-  border-bottom: 2px solid var(--primary);
+  border-bottom: 2px solid #00eaff;
+  color: #00eaff;
 }
 
 .drop-shadow {

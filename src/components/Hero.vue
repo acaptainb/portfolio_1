@@ -1,69 +1,57 @@
 <template>
-  <div class="hero shadow">
-    <header class="container-fluid p-5">
-      <div class="row h-100 align-items-center text-shadow">
-        <div class="col offset-lg-1 col-lg-10">
-          <div class="text-light">
-            <h1 class="text-shadow mt-3">
-              {{ about.name }}
-              <span class="ms-md-3 me-md-3">|</span>
-              {{ about.title }}
-            </h1>
-          </div>
-        </div>
-      </div>
-    </header>
-  </div>
+  <section class="hero">
+    <div class="content">
+      <h1>{{ about.name }}</h1>
+      <h2>{{ about.title }}</h2>
+      <p>{{ about.summary }}</p>
+    </div>
+  </section>
 </template>
 
 <script>
-import { AppState } from '../AppState.js';
+import { AppState } from '../AppState.js'
 
 export default {
   computed: {
     about() {
-      return AppState.about;
+      return AppState.about
     }
   }
-};
+}
 </script>
 
-<style scoped lang="scss">
-header {
-  height: 47vh;
-  font-size: 18pt;
-  position: relative;
-  background-color: #090219;
-  z-index: 2;
+<style scoped>
+.hero {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  background-color: #0b1020;
+  padding: 4rem 2rem;
+}
 
-  &::after {
-    content: '';
-    z-index: 1;
-    background-image: url(../assets/img/bg.jpg);
-    position: absolute;
-    background-position: top;
-    background-size: cover;
-    pointer-events: none;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    opacity: .2;
-  }
+.content {
+  max-width: 900px;
+  margin: 0 auto;
+}
 
-  h1 {
-    animation: infinite 3s linear alternate hue-rotate;
-  }
+h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #ffffff;
+}
 
-  @keyframes hue-rotate {
-    0% {
-      filter: hue-rotate(0deg) drop-shadow(2px 4px 6px #808000);
-    }
+h2 {
+  font-size: 1.4rem;
+  margin-top: 0.5rem;
+  color: #00eaff;
+  font-weight: 500;
+}
 
-    100% {
-      filter: hue-rotate(360deg) drop-shadow(2px 4px 6px #80004d);
-    }
-
-  }
+p {
+  margin-top: 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #cfd6ff;
+  max-width: 700px;
 }
 </style>
