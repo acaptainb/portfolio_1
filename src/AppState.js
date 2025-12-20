@@ -9,7 +9,7 @@ export const AppState = reactive({
   about: {
     name: "Abdulaziz Abbasov",
     title: "Computer Engineering Student | Software Engineer",
-    summary: "Computer engineering student with experience building full-stack web applications using modern frameworks and databases. Winner of the Congressional App Challenge with a focus on practical, user-centered software solutions."
+    summary: "Computer engineering student with experience building full-stack web applications using modern frameworks and databases. Winner of the Congressional App Challenge in Idaho with a focus on practical, user-centered software solutions."
   },
 
   applications: [
